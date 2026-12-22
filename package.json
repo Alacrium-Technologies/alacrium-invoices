@@ -5,6 +5,6 @@
   "type": "module",
   "main": "src/index.ts",
   "devDependencies": {
-    "@alacrium/fe-sdk": "workspace:*"
+    "@alacrium/fe-sdk": "^1.0.0"
   }
 }
