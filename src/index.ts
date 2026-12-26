@@ -1,4 +1,4 @@
-import { request, filters } from "@alacrium/fe-sdk";
+import { request, filters } from "fe:sdk";
 
 const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
 
